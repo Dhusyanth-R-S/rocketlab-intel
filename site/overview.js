@@ -41,11 +41,23 @@ Sections.overview = function (root, D) {
       (prods[k] || []).map(function (p) { return '<span class="chip">' + esc(p) + "</span>"; }).join("") + "</div></div>";
   }).join("");
 
+  var place = [hq.city, hq.state].filter(Boolean).join(", ");
+  var lede = "Launch services and space systems company" + (place ? " headquartered in " + place + "." : ".");
+  var bl = [];
+  if (c.ticker) bl.push([c.exchange, c.ticker].filter(Boolean).join(": "));
+  if (emp.value) bl.push(empVal + " employees" + (emp.as_of ? " \u00b7 " + emp.as_of : ""));
+  if (cnt.sec_listed_subsidiaries) bl.push(cnt.sec_listed_subsidiaries + " subsidiaries \u00b7 FY2025 10-K");
+  if ((D.locations || []).length) bl.push((D.locations || []).length + " mapped sites");
+  var heroBadges = bl.map(function (t) { return '<span class="hero-badge"><i></i>' + esc(t) + "</span>"; }).join("");
+
   root.innerHTML =
     '<div class="card hero"><span class="eyebrow">Executive &amp; Corporate Intelligence</span>' +
     '<h1 class="sheen">' + esc((c.name || "Rocket Lab").replace(/ Corp(oration)?$/, "")) + "</h1>" +
-    "<p>" + esc(c.summary || "") + '</p><div class="row">' + links.join("") + "</div></div>" +
+    '<div class="hero-lede">' + esc(lede) + "</div>" +
+    '<div class="hero-badges">' + heroBadges + "</div>" +
+    '<div class="row">' + links.join("") + "</div></div>" +
     '<div class="grid cols-4" style="margin-top:16px">' + stats + "</div>" +
-    '<div class="card" style="margin-top:16px"><span class="eyebrow">Key facts</span><dl class="kv">' + facts + "</dl></div>" +
+    '<div class="card" style="margin-top:16px"><span class="eyebrow">Key facts</span><dl class="kv">' + facts + "</dl>" +
+    (c.summary ? '<p class="about-note"><strong>Summary</strong> (AI-written from sourced filing facts, then checked): ' + esc(c.summary) + "</p>" : "") + "</div>" +
     '<div class="grid cols-2" style="margin-top:16px">' + prodHtml + "</div>";
 };
