@@ -1,0 +1,118 @@
+{
+  "name": "Rocket Lab Corp",
+  "formerly": "Rocket Lab USA, Inc. (until 2025-05-23)",
+  "cik": "0001819994",
+  "ticker": "RKLB",
+  "exchange": "Nasdaq",
+  "industry": "Guided Missiles & Space Vehicles & Parts",
+  "sic_code": "3760",
+  "business_categories": [
+    "Launch Services",
+    "Space Systems"
+  ],
+  "products_and_services": {
+    "Launch Services": [
+      "Electron",
+      "Neutron",
+      "HASTE",
+      "Launch Experience",
+      "Responsive Space",
+      "LAUNCH SAFETY"
+    ],
+    "Space Systems": [
+      "Spacecraft",
+      "Optical Systems",
+      "Star Trackers and Reaction Wheels",
+      "Frontier Radio",
+      "Space Software",
+      "Composite Structures",
+      "Gauss Propulsion",
+      "Robotics",
+      "Optical Communication",
+      "Separation Systems",
+      "Solar Solutions"
+    ]
+  },
+  "headquarters": {
+    "city": "Long Beach",
+    "state": "California",
+    "country": "United States",
+    "address": "3881 McGowen Street, Long Beach, California 90808",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "phone": "714-465-5737",
+  "website": "https://rocketlabcorp.com",
+  "socials": {
+    "facebook": "https://www.facebook.com/RocketLabCorp/",
+    "x": "https://x.com/RocketLab",
+    "linkedin": "https://www.linkedin.com/company/rocket-lab-corp",
+    "youtube": "https://www.youtube.com/@RocketLabCorp"
+  },
+  "fiscal_year_end": "December 31",
+  "employee_count": {
+    "value": 2600,
+    "qualifier": "over",
+    "as_of": "December 31, 2025",
+    "evidence": "For example, our headcount has grown from approximately 1,400 employees as of December 2022 to over 2,600 employees as of December 31, 2025, and we have expanded across multiple areas of our business.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "founding_year": {
+    "value": null,
+    "evidence_sentence": null,
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "UNVERIFIED"
+  },
+  "latest_10k": {
+    "form": "10-K",
+    "filing_date": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "latest_proxy": {
+    "form": "DEF 14A",
+    "filing_date": "2026-04-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "holding_company_reorganization": {
+    "parent": "Rocket Lab Corp.",
+    "subsidiary": "Rocket Lab USA, Inc.",
+    "relationship": "wholly owned subsidiary",
+    "reason": "The 2025 holding-company reorganization resulted in Rocket Lab USA, Inc. continuing as a wholly owned subsidiary of Rocket Lab Corp.",
+    "evidence_sentence": "Pursuant to the terms of the Merger Agreement, Merger Sub merged with and into Rocket Lab USA, with Rocket Lab USA continuing as the surviving corporation and a wholly owned subsidiary of Rocket Lab (the “Merger”).",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "counts": {
+    "people": 25,
+    "board_members": 7,
+    "executives": 19,
+    "sec_listed_subsidiaries": 15
+  },
+  "summary": "Rocket Lab Corp (Nasdaq: RKLB), formerly Rocket Lab USA, Inc., is headquartered in Long Beach, California in the Guided Missiles & Space Vehicles & Parts industry and had over 2,600 employees as of December 31, 2025. Following a May 2025 holding-company reorganization making Rocket Lab USA, Inc. a wholly owned subsidiary of Rocket Lab Corp, it operates across 15 subsidiaries listed in its FY2025 10-K through Launch Services and Space Systems.",
+  "source_urls": [
+    "https://data.sec.gov/submissions/CIK0001819994.json",
+    "https://rocketlabcorp.com",
+    "https://rocketlabcorp.com/about/team/",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+  ]
+}

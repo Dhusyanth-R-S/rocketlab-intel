@@ -1,0 +1,459 @@
+[\
+&#x20; {\
+&#x20;   "full_name": "Sir Peter Beck",\
+&#x20;   "role_category": "CEO",\
+&#x20;   "tier": 1,\
+&#x20;   "education": [],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Chairman of the Board",\
+&#x20;       "start": "May 2021",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "appointed Chairman of the Board in May 2021"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "President and Chief Executive Officer",\
+&#x20;       "start": "July 2013",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "as its President and Chief Executive Officer since July 2013"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Government research institute",\
+&#x20;       "title": "Researcher",\
+&#x20;       "start": "2003",\
+&#x20;       "end": null,\
+&#x20;       "evidence": "went to a government research institute in 2003"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Fisher & Paykel",\
+&#x20;       "title": "Precision Engineer Apprentice",\
+&#x20;       "start": "1993",\
+&#x20;       "end": null,\
+&#x20;       "evidence": "began his career in 1993 with an apprenticeship as precision engineer"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Nina Armagno",\
+&#x20;   "role_category": "Board",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "B.S.",\
+&#x20;       "institution": "U.S. Air Force Academy"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "M.A.",\
+&#x20;       "institution": "Chapman University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "M.S. in National Security Studies",\
+&#x20;       "institution": "National War College"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Independent Director",\
+&#x20;       "start": "November 2023",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "joined the Rocket Lab Board in November 2023 as an independent director"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Council on Foreign Relations",\
+&#x20;       "title": "Member",\
+&#x20;       "start": "2021",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "Since 2021, Lt. Gen. Armagno has served as a member"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "U.S. Space Force",\
+&#x20;       "title": "Director of Staff",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Director of Staff for, the U.S. Space Force"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "U.S. Strategic Command",\
+&#x20;       "title": "Director of Plans & Policy",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Director of Plans & Policy for the U.S. Strategic Command"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Office of the Assistant Secretary for Acquisition for the Air Force",\
+&#x20;       "title": "Director for Space Programs",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Director for Space Programs at the Office of the Assistant Secretary for Acquisition for the Air Force"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "U.S. Armed Forces",\
+&#x20;       "title": "Military Leadership Positions",\
+&#x20;       "start": null,\
+&#x20;       "end": "July 2023",\
+&#x20;       "evidence": "before retiring from active duty in July 2023"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Dr. Edward Frank",\
+&#x20;   "role_category": "Board",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "BSEE",\
+&#x20;       "institution": "Stanford University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "MSEE",\
+&#x20;       "institution": "Stanford University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Ph.D. in Computer Science",\
+&#x20;       "institution": "Carnegie Mellon University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Director",\
+&#x20;       "start": "2022",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "was appointed to the board of Rocket Lab in 2022"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Gradient Technologies",\
+&#x20;       "title": "Executive Chair",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "is Executive Chair of Gradient Technologies"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Apple, Inc.",\
+&#x20;       "title": "Vice President, Macintosh Hardware Systems Engineering",\
+&#x20;       "start": "2009",\
+&#x20;       "end": "2013",\
+&#x20;       "evidence": "from 2009 until 2013 as Vice President, Macintosh Hardware Systems Engineering"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Broadcom Corp",\
+&#x20;       "title": "Corporate Vice President, Research and Development",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as Corporate Vice President, Research and Development"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Epigram, Inc.",\
+&#x20;       "title": "Founding CEO",\
+&#x20;       "start": null,\
+&#x20;       "end": "1999",\
+&#x20;       "evidence": "was the founding CEO of Epigram, Inc."\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Jon A. Olson",\
+&#x20;   "role_category": "Board",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Science in Accounting",\
+&#x20;       "institution": "Indiana University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "MBA",\
+&#x20;       "institution": "Santa Clara University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Independent Director",\
+&#x20;       "start": "2021",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "was appointed to the board of Rocket Lab in 2021"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Kulicke and Soffa, Inc.",\
+&#x20;       "title": "Board Member",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "serves on the Board of Directors of Xilinx, Inc and Kulicke and Soffa, Inc."\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Xilinx, Inc.",\
+&#x20;       "title": "CFO",\
+&#x20;       "start": "2005",\
+&#x20;       "end": "2016",\
+&#x20;       "evidence": "later as CFO at Xilinx from 2005 through to his retirement in 2016"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Intel Corporation",\
+&#x20;       "title": "Financial Leadership",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "at Intel Corporation for over two decades"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Kenneth Possenriede",\
+&#x20;   "role_category": "Board",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Master of Business Administration",\
+&#x20;       "institution": "University of Michigan"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Bachelor's degree in economics",\
+&#x20;       "institution": "Rutgers University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Board Member",\
+&#x20;       "start": "August 2024",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "joined Rocket Lab’s Board of Directors in August 2024"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rutgers Foundation Board of Directors",\
+&#x20;       "title": "Advisor",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "currently serves as an advisor to the Rutgers Foundation Board of Directors"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Lockheed Martin Corporation",\
+&#x20;       "title": "Chief Financial Officer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "including serving as Chief Financial Officer (CFO)"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Lockheed Martin Corporation",\
+&#x20;       "title": "Vice President and Treasurer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as Vice President and Treasurer for Lockheed Martin Corporation"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Lockheed Martin Aeronautics Company",\
+&#x20;       "title": "Vice President of Finance and Program Management",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as Vice President of Finance and Program Management"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Lockheed Martin Corporation",\
+&#x20;       "title": "Vice President of Finance, Electronic Systems",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as Lockheed Martin Corporation’s Vice President of Finance for the Electronic Systems organization"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Merline Saintil",\
+&#x20;   "role_category": "Board",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Science in Computer Science",\
+&#x20;       "institution": "Florida A&M University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "M.B.A.",\
+&#x20;       "institution": "Carnegie Mellon University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Board Member",\
+&#x20;       "start": "2021",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "was appointed to the board of Rocket Lab in 2021"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Intuit",\
+&#x20;       "title": null,\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "including Intuit"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Yahoo!",\
+&#x20;       "title": null,\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Yahoo!"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "PayPal",\
+&#x20;       "title": null,\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "PayPal"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Adobe",\
+&#x20;       "title": null,\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Adobe"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Joyent",\
+&#x20;       "title": null,\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Joyent"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Sun Microsystems",\
+&#x20;       "title": null,\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Sun Microsystems"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Alex Slusky",\
+&#x20;   "role_category": "Board",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Degree in Economics",\
+&#x20;       "institution": "Harvard University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "MBA",\
+&#x20;       "institution": "Harvard Business School"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Board Member",\
+&#x20;       "start": "2021",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "has served as a member of Rocket Lab's board of directors since 2021"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Cambium Networks Corp.",\
+&#x20;       "title": "Director",\
+&#x20;       "start": "March 2020",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "since March 2020"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Vector Capital",\
+&#x20;       "title": "Director, Chief Executive Officer and Chairman",\
+&#x20;       "start": "1997",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "Since its inception in 1997, Mr. Slusky has served as Director, Chief Executive Officer and Chairman"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Vector II",\
+&#x20;       "title": "Chief Executive Officer and Chairman",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "serves as the Chief Executive Officer and Chairman of Vector II"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Vector III",\
+&#x20;       "title": "Chief Executive Officer and Chairman",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "Vector III"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Vector IV",\
+&#x20;       "title": "Chief Executive Officer and Chairman",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "Vector IV"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Technicolor SA",\
+&#x20;       "title": "Director",\
+&#x20;       "start": "July 2013",\
+&#x20;       "end": "2016",\
+&#x20;       "evidence": "from July 2013 until 2016"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Ziff Brothers Investments",\
+&#x20;       "title": "Technology Equity Practice Leader",\
+&#x20;       "start": "1995",\
+&#x20;       "end": "1997",\
+&#x20;       "evidence": "From 1995 until 1997, Mr. Slusky led the technology equity practice"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "New Enterprise Associates",\
+&#x20;       "title": "Partner",\
+&#x20;       "start": "1992",\
+&#x20;       "end": "1995",\
+&#x20;       "evidence": "From 1992 until 1995, Mr. Slusky held various roles, most recently as a partner"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Adam Spice",\
+&#x20;   "role_category": "CFO",\
+&#x20;   "tier": 1,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Business Administration",\
+&#x20;       "institution": "Brigham Young university"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "MBA",\
+&#x20;       "institution": "The University of Texas at Austin"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Chief Financial Officer",\
+&#x20;       "start": "May 2018",\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "has served as Rocket Lab’s Chief Financial Officer since May 2018"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "MaxLinear, Inc.",\
+&#x20;       "title": "Vice President and Chief Financial Officer",\
+&#x20;       "start": "January 2011",\
+&#x20;       "end": "May 2018",\
+&#x20;       "evidence": "From January 2011 until May 2018, he was Vice President and Chief Financial Officer"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Symwave Corporation",\
+&#x20;       "title": "Chief Financial Officer",\
+&#x20;       "start": "October 2009",\
+&#x20;       "end": "November 2010",\
+&#x20;       "evidence": "From October 2009 to November 2010, Mr. Spice was the Chief Financial Officer"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Broadcom Corporation",\
+&#x20;       "title": "Financial and Operational Executive",\
+&#x20;       "start": "July 2000",\
+&#x20;       "end": "September 2009",\
+&#x20;       "evidence": "From July 2000 until September 2009, Mr. Spice held a variety of financial and operational executive roles"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Intel",\
+&#x20;       "title": "Finance Manager",\
+&#x20;       "start": "June 1996",\
+&#x20;       "end": "July 2000",\
+&#x20;       "evidence": "From June 1996 until July 2000, Mr. Spice worked as a finance manager"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; }\
+]

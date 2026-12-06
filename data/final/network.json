@@ -1,0 +1,873 @@
+{
+  "nodes": [
+    {
+      "id": "rklb",
+      "name": "Rocket Lab Corporation",
+      "type": "company"
+    },
+    {
+      "id": "sub_rl_usa",
+      "name": "Rocket Lab USA, Inc.",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sub_rl_nz",
+      "name": "Rocket Lab Limited (New Zealand)",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "New Zealand"
+    },
+    {
+      "id": "sub_rl_global",
+      "name": "Rocket Lab Global Services, LLC",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sub_rl_natsec",
+      "name": "Rocket Lab National Security LLC",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sub_rl_composites",
+      "name": "Rocket Lab Composites LLC",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sub_rl_australia",
+      "name": "Rocket Lab Australia Pty Ltd",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Australia"
+    },
+    {
+      "id": "sub_rl_germany",
+      "name": "Rocket Lab Germany GmbH",
+      "type": "subsidiary"
+    },
+    {
+      "id": "sub_sinclair",
+      "name": "Sinclair Interplanetary / Rocket Lab Space Systems Inc.",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "British Columbia, Canada"
+    },
+    {
+      "id": "sub_asi",
+      "name": "ASI Aerospace LLC (Advanced Solutions, Inc.)",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sub_psc",
+      "name": "Planetary Systems Corporation",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "District of Columbia"
+    },
+    {
+      "id": "sub_solaero",
+      "name": "SolAero Holdings, Inc. (SolAero Technologies Corp.)",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sub_geost",
+      "name": "Geost, LLC (Rocket Lab Optical Systems)",
+      "type": "subsidiary"
+    },
+    {
+      "id": "sub_mynaric",
+      "name": "Mynaric AG",
+      "type": "subsidiary"
+    },
+    {
+      "id": "sub_osi",
+      "name": "Optical Support, Inc.",
+      "type": "subsidiary"
+    },
+    {
+      "id": "sub_motiv",
+      "name": "Motiv Space Systems, Inc. (Rocket Lab Robotics)",
+      "type": "subsidiary"
+    },
+    {
+      "id": "partner_virgin_orbit",
+      "name": "Virgin Orbit Holdings, Inc. (Long Beach production lease & machinery assets)",
+      "type": "company"
+    },
+    {
+      "id": "partner_sailgp",
+      "name": "SailGP Technologies (Warkworth composites facility & assets)",
+      "type": "company"
+    },
+    {
+      "id": "partner_iridium",
+      "name": "Iridium Communications Inc.",
+      "type": "company"
+    },
+    {
+      "id": "person_peter_beck",
+      "name": "Sir Peter Beck (Equatorial Trust / Peek Street Equatorial Trustee Ltd)",
+      "type": "person",
+      "role_category": "CEO"
+    },
+    {
+      "id": "inv_khosla",
+      "name": "Khosla Ventures (VK Services, LLC / Vinod Khosla)",
+      "type": "investor"
+    },
+    {
+      "id": "inv_bessemer",
+      "name": "Bessemer Venture Partners VIII",
+      "type": "investor"
+    },
+    {
+      "id": "inv_blackrock",
+      "name": "BlackRock, Inc.",
+      "type": "investor"
+    },
+    {
+      "id": "inv_vanguard",
+      "name": "Vanguard Capital Management LLC",
+      "type": "investor"
+    },
+    {
+      "id": "cust_sda",
+      "name": "U.S. Space Development Agency (SDA)",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_nasa",
+      "name": "NASA",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_ussf",
+      "name": "U.S. Space Force Space Systems Command (SSC)",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_synspective",
+      "name": "Synspective",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_mda",
+      "name": "MDA Space (for Globalstar)",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_blacksky",
+      "name": "BlackSky",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_iqps",
+      "name": "iQPS (Institute for Q-shu Pioneers of Space)",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "cust_uc_berkeley",
+      "name": "University of California, Berkeley (ESCAPADE)",
+      "type": "partner",
+      "role": "customer"
+    },
+    {
+      "id": "sec_solaero_llc",
+      "name": "SolAero, LLC",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sec_solaero_technologies_corp",
+      "name": "SolAero Technologies Corp.",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sec_solaero_solar_power_llc",
+      "name": "SolAero Solar Power LLC",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "sec_solaero_irb_company_llc",
+      "name": "SolAero IRB Company, LLC",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "New Mexico"
+    },
+    {
+      "id": "sec_lightridge_interco_solutions_holdings_inc",
+      "name": "LightRidge Interco Solutions Holdings, Inc.",
+      "type": "subsidiary",
+      "in_exhibit_21_1": true,
+      "jurisdiction": "Delaware"
+    },
+    {
+      "id": "person_nina_armagno",
+      "name": "Nina Armagno",
+      "type": "person",
+      "role_category": "Board"
+    },
+    {
+      "id": "person_dr_edward_frank",
+      "name": "Dr. Edward Frank",
+      "type": "person",
+      "role_category": "Board"
+    },
+    {
+      "id": "person_jon_a_olson",
+      "name": "Jon A. Olson",
+      "type": "person",
+      "role_category": "Board"
+    },
+    {
+      "id": "person_kenneth_possenriede",
+      "name": "Kenneth Possenriede",
+      "type": "person",
+      "role_category": "Board"
+    },
+    {
+      "id": "person_merline_saintil",
+      "name": "Merline Saintil",
+      "type": "person",
+      "role_category": "Board"
+    },
+    {
+      "id": "person_alex_slusky",
+      "name": "Alex Slusky",
+      "type": "person",
+      "role_category": "Board"
+    },
+    {
+      "id": "person_adam_spice",
+      "name": "Adam Spice",
+      "type": "person",
+      "role_category": "CFO"
+    },
+    {
+      "id": "person_frank_klein",
+      "name": "Frank Klein",
+      "type": "person",
+      "role_category": "COO"
+    },
+    {
+      "id": "person_shaun_o_donnell",
+      "name": "Shaun O'Donnell",
+      "type": "person",
+      "role_category": "Other"
+    },
+    {
+      "id": "person_arjun_kampani",
+      "name": "Arjun Kampani",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_shaun_d_mello",
+      "name": "Shaun D'Mello",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_alek_derejian",
+      "name": "Alek Derejian",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_dr_brad_clevenger",
+      "name": "Dr. Brad Clevenger",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_lachlan_matchett",
+      "name": "Lachlan Matchett",
+      "type": "person",
+      "role_category": "Other"
+    },
+    {
+      "id": "person_brian_rogers",
+      "name": "Brian Rogers",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_richard_french",
+      "name": "Richard French",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_andrew_bunker",
+      "name": "Andrew Bunker",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_morgan_connaughton",
+      "name": "Morgan Connaughton",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_connie_lundgren",
+      "name": "Connie Lundgren",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_cameron_mccarter",
+      "name": "Cameron McCarter",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_matt_reynolds",
+      "name": "Matt Reynolds",
+      "type": "person",
+      "role_category": "VP"
+    },
+    {
+      "id": "person_sandy_tirtey",
+      "name": "Sandy Tirtey",
+      "type": "person",
+      "role_category": "Director"
+    },
+    {
+      "id": "person_amanda_rutenberg",
+      "name": "Amanda Rutenberg",
+      "type": "person",
+      "role_category": "Other"
+    },
+    {
+      "id": "person_ehson_mosleh",
+      "name": "Ehson Mosleh",
+      "type": "person",
+      "role_category": "Other"
+    }
+  ],
+  "edges": [
+    {
+      "from": "rklb",
+      "to": "sub_rl_usa",
+      "relation": "Wholly owned primary U.S. operating subsidiary (incorporated in Delaware in 2013; merged with Vector Acquisition Corp. in August 2021)",
+      "source_url": "https://investors.rocketlabcorp.com/resources/investor-faqs",
+      "status": "REPORTED",
+      "category": "acquisition",
+      "note": "The 2025 holding-company reorganization resulted in Rocket Lab USA, Inc. continuing as a wholly owned subsidiary of Rocket Lab Corp.",
+      "evidence": "Pursuant to the terms of the Merger Agreement, Merger Sub merged with and into Rocket Lab USA, with Rocket Lab USA continuing as the surviving corporation and a wholly owned subsidiary of Rocket Lab (the “Merger”)."
+    },
+    {
+      "from": "rklb",
+      "to": "sub_rl_nz",
+      "relation": "Wholly owned New Zealand operating subsidiary (founded 2006)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_rl_global",
+      "relation": "Wholly owned subsidiary (Delaware)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_rl_natsec",
+      "relation": "Wholly owned subsidiary (Delaware)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_rl_composites",
+      "relation": "Wholly owned subsidiary (Delaware)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_rl_australia",
+      "relation": "Wholly owned subsidiary (Australia)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_rl_germany",
+      "relation": "German subsidiary established in 2026 for European satellite manufacturing and launch services",
+      "source_url": "https://europeanspaceflight.com/rocket-lab-establishes-german-subsidiary/",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_sinclair",
+      "relation": "Acquired in 2020 (Canadian reaction wheel & star tracker manufacturer; operates under Rocket Lab Space Systems Inc.)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_asi",
+      "relation": "Acquired in October 2021 for $40M plus up to $5.5M earnout (spacecraft flight software, GNC, and mission simulation)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_psc",
+      "relation": "Acquired in Q4 2021 for $42M cash and 1,720,841 shares plus earnout (spacecraft mechanical separation systems & dispensers)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-acquire-space-hardware-company-planetary-systems",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_solaero",
+      "relation": "Acquired in Q1 2022 for $80M cash (space-grade solar cells and composite aerospace structures)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000119312521355523/d272243dex991.htm",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "partner_virgin_orbit",
+      "relation": "Asset purchase closed June 2, 2023 (~$19M cash paid for Long Beach facility lease, production machinery, and equipment)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+      "status": "REPORTED",
+      "category": "asset_acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "partner_sailgp",
+      "relation": "Acquired carbon composite manufacturing facility lease, equipment, and 50+ staff in Warkworth, NZ in October 2023",
+      "source_url": "https://www.ibinews.com/mergers-acquisitions-and-exits/rocket-lab-acquires-sailgp-technologies-nz-facility/46231.article",
+      "status": "REPORTED",
+      "category": "asset_acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_geost",
+      "relation": "Acquired on August 12, 2025 for $275M ($125M cash + 3,057,588 shares) plus up to $50M earnout; integrated as Rocket Lab Optical Systems",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-closes-acquisition-geost-expanding-its-national",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_osi",
+      "relation": "Acquired on February 26, 2026 (custom high-precision optical and optomechanical instruments; Tucson, AZ)",
+      "source_url": "https://www.globenewswire.com/news-release/2026/02/26/3246113/0/en/rocket-lab-acquires-optical-support-inc-strengthening-national-security-payload-capability.html",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_mynaric",
+      "relation": "Acquisition completed April 14, 2026 for $155.3M aggregate closing consideration (laser optical communications terminals; Munich, Germany)",
+      "source_url": "https://investors.rocketlabcorp.com/static-files/28eab5d7-0a30-4c60-a5ba-1b85e980450d",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "sub_motiv",
+      "relation": "Definitive agreement announced May 7, 2026 and acquired in Q2 2026; rebranded as Rocket Lab Robotics (in-space robotics, solar array drive assemblies, and precision mechanisms; Pasadena, CA)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000027/rklb-05072026ex991.htm",
+      "status": "REPORTED",
+      "category": "acquisition"
+    },
+    {
+      "from": "rklb",
+      "to": "partner_iridium",
+      "relation": "Definitive merger agreement signed June 28, 2026 (~$8.0B enterprise value); Iridium stockholders approved the merger on September 24, 2026 (~99.6% of votes cast); closing expected mid-2027",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/iridium-stockholders-approve-acquisition-rocket-lab",
+      "status": "REPORTED",
+      "category": "pending_acquisition"
+    },
+    {
+      "from": "person_peter_beck",
+      "to": "rklb",
+      "relation": "Founder, President, CEO, Chairman & major insider shareholder (46,443,180 shares / 7.5% beneficial ownership as of March 30, 2026 per DEF 14A proxy statement)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm",
+      "status": "REPORTED",
+      "category": "founder_shareholder"
+    },
+    {
+      "from": "inv_khosla",
+      "to": "rklb",
+      "relation": "Major VC / >5% beneficial owner (34,888,272 shares / 6.1% as of March 30, 2026 per DEF 14A proxy statement & Schedule 13D/A)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm",
+      "status": "REPORTED",
+      "category": "shareholder"
+    },
+    {
+      "from": "inv_blackrock",
+      "to": "rklb",
+      "relation": "Major institutional >5% beneficial owner (30,222,153 shares / 5.2% as of March 30, 2026 per DEF 14A proxy statement)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm",
+      "status": "REPORTED",
+      "category": "shareholder"
+    },
+    {
+      "from": "inv_vanguard",
+      "to": "rklb",
+      "relation": "Major institutional >5% beneficial owner (30,080,579 shares / 5.19% as of June 30, 2026 per Schedule 13G filed July 31, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000210011926001449/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "status": "REPORTED",
+      "category": "shareholder"
+    },
+    {
+      "from": "inv_bessemer",
+      "to": "rklb",
+      "relation": "Major early venture capital shareholder (40,738,544 shares reported in 2024 DEF 14A proxy statement citing Schedule 13D/A filed February 14, 2024; subsequently reduced below 5% threshold prior to 2026 proxy)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024047569/rklb-20240424.htm",
+      "status": "HISTORICAL",
+      "category": "shareholder",
+      "note": "Stake from the 2024 proxy statement; the cited source does not show the current holding."
+    },
+    {
+      "from": "cust_sda",
+      "to": "rklb",
+      "relation": "Prime defense customer ($515M contract for 18 Tranche 2 Transport Layer-Beta satellites; $816M contract for 18 Tracking Layer Tranche 3 satellites)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-fourth-quarter-and-full-year-2025-financial",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "cust_nasa",
+      "to": "rklb",
+      "relation": "Civil space customer (twin ESCAPADE Mars spacecraft, VADR launch services, CAPSTONE lunar mission)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "cust_uc_berkeley",
+      "to": "rklb",
+      "relation": "Mission partner for NASA ESCAPADE twin Mars spacecraft (Blue and Gold)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "status": "REPORTED",
+      "category": "partner"
+    },
+    {
+      "from": "cust_ussf",
+      "to": "rklb",
+      "relation": "Defense customer ($90M Space Systems Command contract for 2 GEO satellites with Heimdall space domain awareness payloads)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-awarded-90m-contract-build-geo-satellites-hosting",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "cust_synspective",
+      "to": "rklb",
+      "relation": "Largest commercial Electron launch customer (47 total StriX SAR satellite missions contracted, including 20-launch deal in Sept 2026)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-secures-largest-ever-electron-commercial-deal-20",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "cust_mda",
+      "to": "rklb",
+      "relation": "Spacecraft customer ($143M contract to build 17 Lightning-derived satellite platforms for Globalstar constellation replenishment)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-satellite-platforms-built-mda-space-successfully",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "cust_blacksky",
+      "to": "rklb",
+      "relation": "Commercial launch customer (multiple dedicated Electron multi-launch contracts for Gen-3 Earth observation satellites)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-secures-latest-multi-launch-contract-blacksky-4x",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "cust_iqps",
+      "to": "rklb",
+      "relation": "Commercial launch customer (multi-launch Electron contracts for QPS-SAR Earth-imaging constellation)",
+      "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-secures-multi-launch-deal-iqps-three-dedicated",
+      "status": "REPORTED",
+      "category": "customer"
+    },
+    {
+      "from": "rklb",
+      "to": "sec_solaero_llc",
+      "relation": "Listed as a subsidiary in Exhibit 21.1 of the FY2025 10-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sec_solaero_technologies_corp",
+      "relation": "Listed as a subsidiary in Exhibit 21.1 of the FY2025 10-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sec_solaero_solar_power_llc",
+      "relation": "Listed as a subsidiary in Exhibit 21.1 of the FY2025 10-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sec_solaero_irb_company_llc",
+      "relation": "Listed as a subsidiary in Exhibit 21.1 of the FY2025 10-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "rklb",
+      "to": "sec_lightridge_interco_solutions_holdings_inc",
+      "relation": "Listed as a subsidiary in Exhibit 21.1 of the FY2025 10-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "status": "REPORTED",
+      "category": "subsidiary"
+    },
+    {
+      "from": "person_peter_beck",
+      "to": "rklb",
+      "relation": "Founder, President and Chief Executive Officer, Chair of the Board",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_peter_beck",
+      "to": "rklb",
+      "relation": "Founder, President and Chief Executive Officer",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_nina_armagno",
+      "to": "rklb",
+      "relation": "Independent Director",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_dr_edward_frank",
+      "to": "rklb",
+      "relation": "Independent Director",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_jon_a_olson",
+      "to": "rklb",
+      "relation": "Independent Director",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_kenneth_possenriede",
+      "to": "rklb",
+      "relation": "Independent Director",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_merline_saintil",
+      "to": "rklb",
+      "relation": "Lead Independent Director",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_alex_slusky",
+      "to": "rklb",
+      "relation": "Vector Capital",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "board"
+    },
+    {
+      "from": "person_adam_spice",
+      "to": "rklb",
+      "relation": "Chief Financial Officer",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_frank_klein",
+      "to": "rklb",
+      "relation": "Chief Operations Officer",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_shaun_o_donnell",
+      "to": "rklb",
+      "relation": "Chief Engineer - Special Projects",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_arjun_kampani",
+      "to": "rklb",
+      "relation": "Senior Vice President - General Counsel and Corporate Secretary",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_shaun_d_mello",
+      "to": "rklb",
+      "relation": "Vice President - Neutron",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_alek_derejian",
+      "to": "rklb",
+      "relation": "Vice President - New Zealand Operations",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_dr_brad_clevenger",
+      "to": "rklb",
+      "relation": "Vice President - Space Systems",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_lachlan_matchett",
+      "to": "rklb",
+      "relation": "Deputy Chief Engineer",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_brian_rogers",
+      "to": "rklb",
+      "relation": "Vice President – Global Launch Services",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_richard_french",
+      "to": "rklb",
+      "relation": "Vice President - Business Development and Strategy, Space Systems.",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_andrew_bunker",
+      "to": "rklb",
+      "relation": "Vice President - Government Operations and Business Strategy",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_morgan_connaughton",
+      "to": "rklb",
+      "relation": "Vice President - Marketing and Communications",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_connie_lundgren",
+      "to": "rklb",
+      "relation": "Vice President - People & Culture",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_cameron_mccarter",
+      "to": "rklb",
+      "relation": "Vice President - Global Supply Chain",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_matt_reynolds",
+      "to": "rklb",
+      "relation": "Vice President - Global Information Technology",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_sandy_tirtey",
+      "to": "rklb",
+      "relation": "Senior Director - Global Commercial Launch Services",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_amanda_rutenberg",
+      "to": "rklb",
+      "relation": "Deputy General Counsel",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    },
+    {
+      "from": "person_ehson_mosleh",
+      "to": "rklb",
+      "relation": "Space Systems Chief Engineer",
+      "source_url": "https://rocketlabcorp.com/about/team/",
+      "status": "REPORTED",
+      "category": "leadership"
+    }
+  ]
+}

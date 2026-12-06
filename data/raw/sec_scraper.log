@@ -1,0 +1,39 @@
+2026-12-05 22:41:07,616 | INFO | Starting Rocket Lab SEC scraper
+2026-12-05 22:41:07,617 | INFO | Requesting: https://data.sec.gov/submissions/CIK0001819994.json
+2026-12-05 22:41:08,358 | INFO | Total filing records: 667
+2026-12-05 22:41:08,359 | INFO | Latest 10-K: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm
+2026-12-05 22:41:08,361 | INFO | Latest DEF 14A: https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm
+2026-12-05 22:41:08,598 | INFO | Requesting: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm
+2026-12-05 22:41:09,489 | INFO | Requesting: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/index.json
+2026-12-05 22:41:09,811 | WARNING | Exhibit 21.1 not found in latest 10-K
+2026-12-05 22:41:09,812 | WARNING | Subsidiary information unavailable
+2026-12-05 22:41:09,817 | INFO | SEC collection completed
+2026-12-05 22:41:09,818 | INFO | Output saved to: C:\Users\admin\Documents\rocketlab-intel\data\raw\sec_raw.json
+2026-12-06 09:36:18,776 | INFO | ============================================================
+2026-12-06 09:36:18,777 | INFO | ROCKET LAB SEC DATA COLLECTION
+2026-12-06 09:36:18,777 | INFO | ============================================================
+2026-12-06 09:36:18,779 | INFO | Retrieving SEC submissions
+2026-12-06 09:36:18,779 | INFO | GET https://data.sec.gov/submissions/CIK0001819994.json
+2026-12-06 09:36:19,440 | INFO | Latest 10-K: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm
+2026-12-06 09:36:19,441 | INFO | Latest DEF 14A: https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm
+2026-12-06 09:36:19,442 | INFO | Downloading 10-K
+2026-12-06 09:36:19,684 | INFO | GET https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm
+2026-12-06 09:36:21,146 | INFO | Extracting headquarters
+2026-12-06 09:36:21,151 | INFO | Extracting employee count
+2026-12-06 09:36:21,159 | INFO | Extracting founding year
+2026-12-06 09:36:21,195 | INFO | Extracting subsidiaries
+2026-12-06 09:36:21,195 | INFO | Downloading Exhibit 21.1
+2026-12-06 09:36:21,195 | INFO | GET https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm
+2026-12-06 09:36:21,787 | INFO | Extracted 15 subsidiary records
+2026-12-06 09:36:21,788 | INFO | Checking Rocket Lab USA, Inc. relationship
+2026-12-06 09:36:21,805 | INFO | ============================================================
+2026-12-06 09:36:21,806 | INFO | COLLECTION COMPLETED
+2026-12-06 09:36:21,807 | INFO | Company: Rocket Lab Corp
+2026-12-06 09:36:21,809 | INFO | Subsidiaries: 15
+2026-12-06 09:36:21,809 | INFO | Headquarters: Long Beach, California
+2026-12-06 09:36:21,810 | INFO | Employee count: 1400
+2026-12-06 09:36:21,811 | INFO | Founding year: None
+2026-12-06 09:36:21,811 | INFO | Overall status: UNVERIFIED
+2026-12-06 09:36:21,813 | INFO | Output: C:\Users\admin\Documents\rocketlab-intel\data\raw\sec_raw.json
+2026-12-06 09:36:21,813 | INFO | Log: C:\Users\admin\Documents\rocketlab-intel\data\raw\sec_scraper.log
+2026-12-06 09:36:21,814 | INFO | ============================================================

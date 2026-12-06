@@ -1,0 +1,192 @@
+{
+  "company": "Rocket Lab Corp",
+  "cik": "0001819994",
+  "collection_date": "2026-12-06T09:45:49.090588+05:30",
+  "latest_10k": {
+    "form": "10-K",
+    "filing_date": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "latest_proxy": {
+    "form": "DEF 14A",
+    "filing_date": "2026-04-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "headquarters": {
+    "value": "Long Beach, California",
+    "address": "3881 McGowen Street, Long Beach, California 90808",
+    "evidence_sentence": "Corporate Information Our corporate headquarters are located at 3881 McGowen Street, Long Beach, California 90808, and our telephone number is (714) 465-5737.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "employee_count": {
+    "value": 2600,
+    "qualifier": "over",
+    "date": "December 31, 2025",
+    "evidence_sentence": "For example, our headcount has grown from approximately 1,400 employees as of December 2022 to over 2,600 employees as of December 31, 2025, and we have expanded across multiple areas of our business.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "founding_year": {
+    "value": null,
+    "evidence_sentence": null,
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "UNVERIFIED"
+  },
+  "exhibit_21_1_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+  "subsidiaries": [
+    {
+      "name": "Rocket Lab USA, Inc.",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Rocket Lab Global Services, LLC",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Rocket Lab Limited",
+      "jurisdiction": "New Zealand",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Rocket Lab Space Systems Inc.",
+      "jurisdiction": "British Columbia, Canada",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "ASI Aerospace LLC",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Planetary Systems Corporation",
+      "jurisdiction": "District of Columbia",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "SolAero Holdings, Inc.",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "SolAero, LLC",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "SolAero Technologies Corp.",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "SolAero Solar Power LLC",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "SolAero IRB Company, LLC",
+      "jurisdiction": "New Mexico",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Rocket Lab Australia Pty Ltd.",
+      "jurisdiction": "Australia",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Rocket Lab National Security LLC",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "Rocket Lab Composites LLC",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    },
+    {
+      "name": "LightRidge Interco Solutions Holdings, Inc.",
+      "jurisdiction": "Delaware",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm"
+      ],
+      "status": "REPORTED"
+    }
+  ],
+  "rocket_lab_usa_relationship": {
+    "parent": "Rocket Lab Corp.",
+    "subsidiary": "Rocket Lab USA, Inc.",
+    "relationship": "wholly owned subsidiary",
+    "reason": "The 2025 holding-company reorganization resulted in Rocket Lab USA, Inc. continuing as a wholly owned subsidiary of Rocket Lab Corp.",
+    "evidence_sentence": "Pursuant to the terms of the Merger Agreement, Merger Sub merged with and into Rocket Lab USA, with Rocket Lab USA continuing as the surviving corporation and a wholly owned subsidiary of Rocket Lab (the “Merger”).",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+    ],
+    "status": "REPORTED"
+  },
+  "source_urls": [
+    "https://data.sec.gov/submissions/CIK0001819994.json",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-2025xex21_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1819994/000162828026023922/rklb-20260406.htm"
+  ],
+  "status": "UNVERIFIED"
+}

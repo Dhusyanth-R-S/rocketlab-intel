@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Global Headquarters & Spacecraft Production Complex",
+    "type": "HQ",
+    "city": "Long Beach",
+    "country": "United States",
+    "lat": 33.8307,
+    "lng": -118.1487,
+    "description": "Corporate headquarters, mission control, and spacecraft manufacturing complex at 3881 McGowen Street, Long Beach, CA 90808 (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Engine Development Center",
+    "type": "factory",
+    "city": "Long Beach",
+    "country": "United States",
+    "lat": 33.8286,
+    "lng": -118.1456,
+    "description": "Rutherford and Archimedes rocket engine manufacturing and development facility established in former Virgin Orbit premises in Long Beach, CA (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Launch Complex 1 (LC-1)",
+    "type": "launch site",
+    "city": "Māhia Peninsula",
+    "country": "New Zealand",
+    "lat": -39.26085,
+    "lng": 177.86586,
+    "description": "Private commercial orbital spaceport with Pads 1A and 1B near Ahuriri Point on the southern tip of Māhia Peninsula, Hawke's Bay (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Launch Complex 2 (LC-2) & Launch Complex 3 (LC-3)",
+    "type": "launch site",
+    "city": "Wallops Island",
+    "country": "United States",
+    "lat": 37.8467,
+    "lng": -75.4792,
+    "description": "Electron/HASTE launch pad (LC-2) and Neutron launch complex/assembly & integration facilities (LC-3) at Mid-Atlantic Regional Spaceport (MARS), Wallops Island, VA (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "New Zealand Headquarters & Production Complex",
+    "type": "factory",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "lat": -36.9125,
+    "lng": 174.8354,
+    "description": "Main Electron stage manufacturing, avionics, and reaction wheel production facility in Mount Wellington, Auckland (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Kopuku Propulsion Test Center",
+    "type": "factory",
+    "city": "Kopuku",
+    "country": "New Zealand",
+    "lat": -37.2431,
+    "lng": 175.1583,
+    "description": "Propulsion testing complex in Kopuku, Waikato (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Warkworth Carbon Composites Facility",
+    "type": "factory",
+    "city": "Warkworth",
+    "country": "New Zealand",
+    "lat": -36.4048,
+    "lng": 174.6512,
+    "description": "70,000 sq ft carbon composite manufacturing complex (73 Woodcocks Road, Warkworth) acquired from SailGP Technologies for Electron and Neutron structures (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Space Solar Power Production Facility (SolAero)",
+    "type": "factory",
+    "city": "Albuquerque",
+    "country": "United States",
+    "lat": 35.0583,
+    "lng": -106.5356,
+    "description": "Space-grade solar cell and array manufacturing facility at 10420 Research Rd SE, Albuquerque, NM 87123 (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Space Structures Complex",
+    "type": "factory",
+    "city": "Middle River",
+    "country": "United States",
+    "lat": 39.3262,
+    "lng": -76.4258,
+    "description": "Carbon composite structures and Neutron development/production facility in Middle River, MD (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Archimedes Engine Test Complex (NASA Stennis Space Center)",
+    "type": "factory",
+    "city": "Stennis Space Center",
+    "country": "United States",
+    "lat": 30.3627,
+    "lng": -89.6006,
+    "description": "Rocket engine testing complex at NASA Stennis Space Center, Hancock County, MS (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Flight Software & GNC Engineering Center (ASI)",
+    "type": "office",
+    "city": "Littleton",
+    "country": "United States",
+    "lat": 39.5661,
+    "lng": -105.0844,
+    "description": "Spacecraft flight software, GNC, and mission simulation engineering office in Littleton, CO (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Separation Systems Production Facility (Planetary Systems)",
+    "type": "factory",
+    "city": "Silver Spring",
+    "country": "United States",
+    "lat": 39.0087,
+    "lng": -77.0494,
+    "description": "Satellite separation systems and Canisterized Satellite Dispenser facility in Silver Spring, MD (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Spacecraft Hardware Production Facility (Sinclair Interplanetary)",
+    "type": "factory",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.6475,
+    "lng": -79.4017,
+    "description": "Star tracker and reaction wheel design, clean-room manufacturing, and qualification facility in Toronto, Ontario (per FY2025 Form 10-K Item 2. Properties).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Optical Systems (Geost & Optical Support)",
+    "type": "factory",
+    "city": "Tucson",
+    "country": "United States",
+    "lat": 32.2226,
+    "lng": -110.9747,
+    "description": "Electro-optical and infrared (EO/IR) payload and precision optomechanical manufacturing facilities in Tucson, AZ (per FY2025 Form 10-K Item 2. Properties & Form 8-K).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Robotics (Motiv Space Systems)",
+    "type": "factory",
+    "city": "Pasadena",
+    "country": "United States",
+    "lat": 34.1478,
+    "lng": -118.1445,
+    "description": "In-space robotics, solar array drive assemblies, and precision mechanisms facility in Pasadena, CA (acquired Q2 2026).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000027/rklb-05072026ex991.htm",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Germany & Mynaric Laser Communications Hub",
+    "type": "factory",
+    "city": "Munich",
+    "country": "Germany",
+    "lat": 48.1018,
+    "lng": 11.2981,
+    "description": "European headquarters and optical communications terminal production hub in Munich / Gilching, Germany (acquired April 2026).",
+    "source_url": "https://investors.rocketlabcorp.com/static-files/28eab5d7-0a30-4c60-a5ba-1b85e980450d",
+    "precision": "approximate"
+  },
+  {
+    "name": "Rocket Lab Australia Office",
+    "type": "office",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "description": "Australian subsidiary office (Rocket Lab Australia Pty Ltd; per Form 10-K Exhibit 21.1).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024022160/rklb-ex21_1.htm",
+    "precision": "approximate",
+    "needs_review": "Source shows an Australian subsidiary exists; an office in Melbourne is not confirmed."
+  }
+]

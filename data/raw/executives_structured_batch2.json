@@ -1,0 +1,344 @@
+[\
+&#x20; {\
+&#x20;   "full_name": "Shaun O'Donnell",\
+&#x20;   "role_category": "Other",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Electrical and Electronic Engineering degree",\
+&#x20;       "institution": "University of Auckland"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Chief Engineer - Special Projects",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "In his role as Chief Engineer - Special Projects"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Executive Vice President - Global Operations",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as Executive Vice President - Global Operations"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Head of Guidance Navigation and Control (GNC) Division",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "was the head of the Guidance Navigation and Control (GNC) division"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Engineering and Space Systems Development",\
+&#x20;       "start": "2007",\
+&#x20;       "end": null,\
+&#x20;       "evidence": "has been with the company since 2007"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Arjun Kampani",\
+&#x20;   "role_category": "Other",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Juris Doctor",\
+&#x20;       "institution": "Case Western Reserve University School of Law"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Arts",\
+&#x20;       "institution": "University of Michigan"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Senior Vice President, General Counsel and Corporate Secretary",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "is Rocket Lab's Senior Vice President, General Counsel and Corporate Secretary"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Aerojet Rocketdyne",\
+&#x20;       "title": "Senior Vice President, General Counsel and Secretary",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as Senior Vice President, General Counsel and Secretary"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "General Dynamics Land Systems",\
+&#x20;       "title": "Vice President, General Counsel & Secretary",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "serve as Vice President, General Counsel & Secretary for General Dynamics Land Systems"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "General Dynamics Corporation",\
+&#x20;       "title": "Mergers and Acquisitions Lawyer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "spent 10 years at General Dynamics Corporation where he was its top mergers and acquisitions lawyer"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "AM Law 100 firm",\
+&#x20;       "title": "Lawyer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "began his career in New York at an AM Law 100 firm"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Shaun D'Mello",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "First Class Honors degree in Aerospace Engineering",\
+&#x20;       "institution": "University of Sydney"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President - Neutron",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "As the Vice President - Neutron"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Electron Test and Launch Operations",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "previously oversaw the execution of Electron test and launch operations"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Launch Sites Development and Operations",\
+&#x20;       "start": "2014",\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Shaun has been with the Rocket Lab team since 2014"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Alek Derejian",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "1 st Class (Hons) Degree in Avionic Systems Engineering",\
+&#x20;       "institution": null\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Post Graduate Certificate in Aerospace Design, Manufacture and Management",\
+&#x20;       "institution": null\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President - New Zealand Operations",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "Alek is responsible for the day-to-day operations of Rocket Lab in New Zealand"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Director – Propulsion Test Complex",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as the Director – Propulsion Test Complex"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Airwork NZ",\
+&#x20;       "title": "Senior Person / Helicopter MRO Workshops",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "while running three helicopter MRO workshops at Airwork NZ"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rolls-Royce Plc",\
+&#x20;       "title": "Engineering and Gas Turbine Operations",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "spent 19 years at Rolls-Royce Plc"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Dr. Brad Clevenger",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Ph.D. in Analytical Chemistry",\
+&#x20;       "institution": "University of Texas at Austin"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Science in Chemistry",\
+&#x20;       "institution": "University of Florida"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President of Space Systems",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "currently serves as Vice President of Space Systems at Rocket Lab"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "SolAero Technologies",\
+&#x20;       "title": "Executive Roles",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "held multiple executive roles at SolAero Technologies"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "EMCORE Corporation",\
+&#x20;       "title": "Executive Roles",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "and its predecessor, EMCORE Corporation"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "U.S. Department of Energy – Naval Reactors Program",\
+&#x20;       "title": "Staff Member",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served as a staff member with the U.S. Department of Energy’s Naval Reactors Program"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Lachlan Matchett",\
+&#x20;   "role_category": "Other",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor’s degree in Mechanical Engineering",\
+&#x20;       "institution": "University of Canterbury"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Master’s degree in Electrical Engineering",\
+&#x20;       "institution": "University of Canterbury"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Deputy Chief Engineer",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "has been part of the Rocket Lab team for more than a decade"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President - Propulsion",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "previously serving as Vice President - Propulsion"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Brian Rogers",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Science in Mechanical Engineering",\
+&#x20;       "institution": "University of Colorado"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Master of Science in Mechatronics Engineering",\
+&#x20;       "institution": "University of Denver"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Master of Business Administration",\
+&#x20;       "institution": "Colorado State University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President of Global Launch Services",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "As Vice President of Global Launch Services"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Ball Aerospace",\
+&#x20;       "title": "Advanced Systems Manager",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Brian was Advanced Systems Manager at Ball Aerospace"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "United Launch Alliance",\
+&#x20;       "title": "Launch Vehicle Design, Manufacturing and Launch Support",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "leadership roles in launch vehicle design, manufacturing, and launch support"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "NASA Marshall Space Flight Center",\
+&#x20;       "title": "Systems Engineering",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "systems engineering of the Ares launch vehicles at NASA Marshall Space Flight Center"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Richard French",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Masters degree in Space Systems Engineering",\
+&#x20;       "institution": "University of Michigan"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Bachelors degree in Aerospace Engineering",\
+&#x20;       "institution": "University of Michigan"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President - Business Development and Strategy, Space Systems",\
+&#x20;       "start": null,\
+&#x20;       "end": "present",\
+&#x20;       "evidence": "Richard French leads business development and strategy for Rocket Lab’s space systems division"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "NASA Headquarters",\
+&#x20;       "title": "Staff Technologist, Space Technology Mission Directorate",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "as a Staff Technologist in the Space Technology Mission Directorate"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "NASA Jet Propulsion Laboratory",\
+&#x20;       "title": "Technology Partnerships and Space Accelerator Program",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "spent over a decade at NASA’s Jet Propulsion Laboratory"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "NASA",\
+&#x20;       "title": "Lead Mechanical Systems Engineer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "as a lead mechanical systems engineer on the Soil Moisture Active Passive mission"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; }\
+]

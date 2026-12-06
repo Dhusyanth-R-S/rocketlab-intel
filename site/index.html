@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rocket Lab - Executive & Corporate Intelligence Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="logo">RL</span><span>Rocket Lab<small>Intelligence</small></span></a>
+    <nav id="side-nav">
+      <a href="#overview" data-sec="overview" data-n="01">Overview</a>
+      <a href="#leadership" data-sec="leadership" data-n="02">Leadership</a>
+      <a href="#careers" data-sec="careers" data-n="03">Careers</a>
+      <a href="#charts" data-sec="charts" data-n="04">Charts</a>
+      <a href="#network" data-sec="network" data-n="05">Network</a>
+      <a href="#locations" data-sec="locations" data-n="06">Locations</a>
+    </nav>
+    <div class="mode">
+      <span class="eyebrow">Mode</span>
+      <div class="seg" role="group" aria-label="Colour mode">
+        <button type="button" data-mode="dark">Dark</button>
+        <button type="button" data-mode="light">Light</button>
+      </div>
+    </div>
+  </aside>
+  <main class="content">
+    <section id="overview"><div class="wrap" id="overview-root"></div></section>
+    <section id="leadership"><div class="wrap" id="leadership-root"></div></section>
+    <section id="careers"><div class="wrap" id="careers-root"></div></section>
+    <section id="charts"><div class="wrap" id="charts-root"></div></section>
+    <section id="network"><div class="wrap" id="network-root"></div></section>
+    <section id="locations"><div class="wrap" id="locations-root"></div></section>
+    <footer class="wrap foot">
+      Data collected automatically from rocketlabcorp.com, SEC EDGAR and public press releases.
+      Facts are labelled REPORTED (sourced), ESTIMATED or UNVERIFIED.
+    </footer>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="leadership.js"></script>
+<script src="careers.js"></script>
+<script src="overview.js"></script>
+<script src="charts.js"></script>
+<script src="network.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

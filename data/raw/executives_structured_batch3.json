@@ -1,0 +1,323 @@
+[\
+&#x20; {\
+&#x20;   "full_name": "Frank Klein",\
+&#x20;   "role_category": "COO",\
+&#x20;   "tier": 1,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Masters’ Degree in Electrical and Industrial Engineering",\
+&#x20;       "institution": "Baden-Wuerttemberg Cooperative State University Stuttgart"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Bachelor's degree in Business Administration",\
+&#x20;       "institution": "FernUniversität in Hagen"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Chief Operations Officer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "As Chief Operations Officer, Frank Klein leads Rocket Lab’s efforts"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rivian Automative",\
+&#x20;       "title": "COO",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Most recently Mr Klein served as COO at Rivian Automative"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Magna Steyr AG",\
+&#x20;       "title": "President",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Mr Klein also served as President of Magna Steyr AG"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Mercedes-Benz Vans",\
+&#x20;       "title": "Vice President of Mercedes-Benz Vans Operations",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "While Vice President of Mercedes-Benz Vans Operations"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Daimler AG (now Mercedes-Benz Group)",\
+&#x20;       "title": "Leadership roles across Vehicle Research, Trucks, Cars, and Van manufacturing",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served Daimler AG (now Mercedes-Benz Group) for 27 years"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Andrew Bunker",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Arts in Political Science",\
+&#x20;       "institution": "Wake Forest University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President - Government Operations and Business Strategy",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "As Vice President of Government Operations and Business Strategy"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "United Launch Alliance (ULA)",\
+&#x20;       "title": "Director of Government Operations",\
+&#x20;       "start": null,\
+&#x20;       "end": "November 2021",\
+&#x20;       "evidence": "held the role of Director of Government Operations at United Launch Alliance (ULA)"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Office of House Speaker John A. Boehner",\
+&#x20;       "title": "Legislative and House Floor operations roles",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "served in a variety of positions supporting legislative efforts and operations on the House Floor"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Morgan Connaughton",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Communication Studies",\
+&#x20;       "institution": "Auckland University of Technology"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President of Marketing & Communications",\
+&#x20;       "start": "2017",\
+&#x20;       "end": null,\
+&#x20;       "evidence": "formally joining the company in 2017"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Strategic Consultant",\
+&#x20;       "start": "2014",\
+&#x20;       "end": "2017",\
+&#x20;       "evidence": "first partnered with Rocket Lab in 2014, when as a strategic consultant"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Porter Novelli",\
+&#x20;       "title": "Media relations and public affairs campaigns",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "she honed her capabilities at communications agency Porter Novelli"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Connie Lundgren",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor’s degree in political science",\
+&#x20;       "institution": "California Polytechnic State University, San Luis Obispo"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Juris Doctor degree",\
+&#x20;       "institution": null\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President of People & Culture",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Connie Lundgren is Vice President of People & Culture"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "General Dynamics National Steel & Shipbuilding Company",\
+&#x20;       "title": "Director",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "she was a Director for General Dynamics National Steel & Shipbuilding Company"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Solicitor’s Office for the U.S. Secretary of the Interior",\
+&#x20;       "title": "Legal services",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "previously worked in the Solicitor’s Office for the U.S. Secretary of the Interior"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Cameron McCarter",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Bachelor of Science in Business Management",\
+&#x20;       "institution": "Arizona State University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Master of Business Administration",\
+&#x20;       "institution": "Thunderbird School of Global Management"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President of Supply Chain",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Cameron McCarter is Rocket Lab’s Vice President of Supply Chain"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Tesla and Rivian",\
+&#x20;       "title": "Supply chain operations",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "held positions at Tesla and Rivian standing up critical supply chain operations"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Northrop Grumman",\
+&#x20;       "title": "Roles in Space Technology and Aerospace divisions",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "spent the early part of his career at Northrop Grumman's Space Technology and Aerospace divisions"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Matt Reynolds",\
+&#x20;   "role_category": "VP",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President - Global Information Technology",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Matt is responsible for Rocket Lab’s global information technology infrastructure"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Marvin Engineering and the Marvin Group",\
+&#x20;       "title": "Chief Information Officer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Matt served as Chief Information Officer for Marvin Engineering and the Marvin Group"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Northrop Grumman",\
+&#x20;       "title": "Enterprise applications implementation",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "spent the early part of his career at Northrop Grumman"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Sandy Tirtey",\
+&#x20;   "role_category": "Director",\
+&#x20;   "tier": 3,\
+&#x20;   "education": [],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Director of Global Commercial Launch Services",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Today, Dr. Tirtey is the Director of Global Commercial Launch Services"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Launch Conductor",\
+&#x20;       "start": "2016",\
+&#x20;       "end": null,\
+&#x20;       "evidence": "becoming Rocket Lab’s Launch Conductor in 2016"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vice President of Vehicle Systems",\
+&#x20;       "start": "2015",\
+&#x20;       "end": "2016",\
+&#x20;       "evidence": "In 2015, Dr. Tirtey took on the role of Vice President of Vehicle Systems"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Vehicle Team Lead",\
+&#x20;       "start": "2013",\
+&#x20;       "end": "2015",\
+&#x20;       "evidence": "joined Rocket Lab in 2013 as Vehicle Team Lead"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Amanda Rutenberg",\
+&#x20;   "role_category": "Other",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Deputy General Counsel",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Amanda Rutenberg is the Deputy General Counsel for Rocket Lab"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Aerojet Rocketdyne",\
+&#x20;       "title": "General Counsel of its Space business unit",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "serving as the General Counsel of its Space business unit"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Seyfarth Shaw and Kirkland & Ellis",\
+&#x20;       "title": "Government contracts and litigation practice groups",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "began her career in the government contracts and litigation practice groups"\
+&#x20;     }\
+&#x20;   ]\
+&#x20; },\
+&#x20; {\
+&#x20;   "full_name": "Ehson Mosleh",\
+&#x20;   "role_category": "Other",\
+&#x20;   "tier": 2,\
+&#x20;   "education": [\
+&#x20;     {\
+&#x20;       "degree": "Masters degree in Computer Science",\
+&#x20;       "institution": "Montana State University"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "degree": "Bachelors degree in Computer Science",\
+&#x20;       "institution": "Montana State University"\
+&#x20;     }\
+&#x20;   ],\
+&#x20;   "career": [\
+&#x20;     {\
+&#x20;       "company": "Rocket Lab",\
+&#x20;       "title": "Space Systems Chief Engineer",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "Ehson Mosleh leads the engineering and development of Rocket Lab’s Space Systems division"\
+&#x20;     },\
+&#x20;     {\
+&#x20;       "company": "Tyvak Nanosatellite Systems Inc.",\
+&#x20;       "title": "Chief Scientist",\
+&#x20;       "start": null,\
+&#x20;       "end": null,\
+&#x20;       "evidence": "he was the Chief Scientist at Tyvak Nanosatellite Systems Inc."\
+&#x20;     }\
+&#x20;   ]\
+&#x20; }\
+]
