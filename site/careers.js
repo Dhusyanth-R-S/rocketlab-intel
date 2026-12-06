@@ -41,7 +41,7 @@ Sections.careers = function (root, DATA) {
       '.cr-card{position:relative;padding:28px;display:flex;flex-direction:column;gap:22px;box-sizing:border-box;min-width:0}',
       '.cr-head{display:flex;gap:16px;align-items:center}',
       '.cr-av{width:64px;height:64px;border-radius:50%;overflow:hidden;flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--panel2);border:1px solid var(--line-strong);color:var(--text);font-weight:600;font-size:19px;letter-spacing:.04em}',
-      '.cr-av img{width:100%;height:100%;object-fit:cover;display:block}',
+      '.cr-av img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}',
       '.cr-name{margin:0;font-size:19px;font-weight:600;line-height:1.25;color:var(--text)}',
       '.cr-role{margin:3px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}',
       '.cr-chips{display:flex;flex-wrap:wrap;gap:8px}',
@@ -137,7 +137,7 @@ Sections.careers = function (root, DATA) {
           var dates = '';
           if (c.start && c.end) dates = esc(c.start) + ' - ' + esc(c.end);
           else if (c.start) dates = 'From ' + esc(c.start);
-          else if (c.end) dates = 'Until ' + esc(c.end);
+          else if (c.end) dates = /^(present|current|now)$/i.test(String(c.end).trim()) ? 'Current role' : 'Until ' + esc(c.end);
 
           var bar = '';
           if (r.s !== null && r.e !== null && r.e >= r.s) {

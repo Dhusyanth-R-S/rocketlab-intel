@@ -57,7 +57,7 @@ Sections.leadership = function (root, DATA) {
       '.ld-card-top{display:flex;gap:14px;align-items:center}',
       '.ld-id{min-width:0}',
       '.ld-av{width:60px;height:60px;border-radius:50%;overflow:hidden;flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--panel2);border:1px solid var(--line-strong);color:var(--text);font-weight:600;font-size:18px;letter-spacing:.04em}',
-      '.ld-av img{width:100%;height:100%;object-fit:cover;display:block}',
+      '.ld-av img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}',
       '.ld-compact .ld-av{width:46px;height:46px;font-size:14px}',
       '.ld-name{margin:0;font-size:17px;font-weight:600;line-height:1.25;color:var(--text)}',
       '.ld-role{margin:3px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}',
@@ -336,7 +336,7 @@ Sections.leadership = function (root, DATA) {
           var dates = '';
           if (c.start && c.end) dates = esc(c.start) + ' - ' + esc(c.end);
           else if (c.start) dates = 'From ' + esc(c.start);
-          else if (c.end) dates = 'Until ' + esc(c.end);
+          else if (c.end) dates = /^(present|current|now)$/i.test(String(c.end).trim()) ? 'Current role' : 'Until ' + esc(c.end);
           return '<li><strong>' + esc(c.title || '') + '</strong>' +
             (c.company ? '<span class="ld-sm">' + esc(c.company) + '</span>' : '') +
             (dates ? '<span class="ld-sm">' + dates + '</span>' : '') + '</li>';

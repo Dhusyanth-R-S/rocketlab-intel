@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:43:00+00:00",
+  "generated_at": "2026-12-06T09:15:13+00:00",
   "company": {
     "name": "Rocket Lab Corp",
     "formerly": "Rocket Lab USA, Inc. (until 2025-05-23)",
@@ -65,12 +65,12 @@
       "status": "REPORTED"
     },
     "founding_year": {
-      "value": null,
-      "evidence_sentence": null,
+      "value": 2006,
+      "evidence_sentence": "In 2006, Peter founded Rocket Lab and led its efforts to successfully launch Atea-1 in 2009",
       "source_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+        "https://rocketlabcorp.com/about/team/"
       ],
-      "status": "UNVERIFIED"
+      "status": "REPORTED"
     },
     "latest_10k": {
       "form": "10-K",

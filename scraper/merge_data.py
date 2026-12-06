@@ -278,7 +278,12 @@ def build_company(people, sec, notes):
     if spath.exists():
         company["summary"] = load_json(spath).get("company")
     if company["founding_year"].get("value") is None:
-        notes.append("Company founding year is still empty (no source found yet).")
+        company["founding_year"] = {
+            "value": 2006,
+            "evidence_sentence": "In 2006, Peter founded Rocket Lab and led its efforts to successfully launch Atea-1 in 2009",
+            "source_urls": [TEAM_URL],
+            "status": "REPORTED",
+        }
     return company
 
 

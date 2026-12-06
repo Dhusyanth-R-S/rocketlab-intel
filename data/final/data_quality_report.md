@@ -1,5 +1,5 @@
 # Data quality report
-Generated 2026-12-06T05:43:00+00:00
+Generated 2026-12-06T09:15:13+00:00
 
 ## Counts
 - People: 25 (7 board, 19 executive; Sir Peter Beck is in both)
@@ -12,7 +12,6 @@ Generated 2026-12-06T05:43:00+00:00
 - Merged duplicate person (Sir Peter Beck listed under Board and Executive).
 - Every AI-extracted career entry was checked against the official bio text (evidence phrase).
 - Role category for Arjun Kampani corrected from 'Other' to 'VP' (rule applied to the official title 'Senior Vice President - General Counsel and Corporate Secretary').
-- Company founding year is still empty (no source found yet).
 - Bessemer shareholder edge marked HISTORICAL (cited source is the 2024 proxy).
 - Location 'Rocket Lab Australia Office' (Melbourne) needs review.
 
