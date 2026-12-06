@@ -91,3 +91,4 @@ rocketlab-intel/
 - Add direct LinkedIn profile URLs where they become publicly available.
 - Add the company founding year once a citable source is processed by the pipeline.
 - Schedule the scrapers to refresh the dataset automatically.
+
