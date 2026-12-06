@@ -163,20 +163,22 @@ Sections.network = function (root, DATA) {
       .nw-graph-top { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
       .nw-graph-heading { font-size:13px; font-weight:700; letter-spacing:.02em; }
       .nw-graph-help { color:var(--muted); font-size:11px; }
-      .nw-graph-wrap { position:relative; width:100%; min-height:300px; overflow:hidden; border-radius:calc(var(--radius) - 4px); background:var(--bg); }
-      .nw-svg { display:block; width:100%; height:auto; min-height:300px; }
+      .nw-graph-wrap { position:relative; width:100%; overflow:hidden; border-radius:calc(var(--radius) - 4px); background:var(--bg); }
+      .nw-svg { display:block; width:100%; height:auto; }
       .nw-edge { stroke:var(--line-strong); stroke-width:1.15; opacity:.55; transition:opacity .18s,stroke-width .18s; }
       .nw-edge.nw-dimmed { opacity:.07; }
       .nw-edge.nw-highlight { opacity:1; stroke:var(--accent); stroke-width:2.3; }
       .nw-node { cursor:pointer; outline:none; }
       .nw-node circle { stroke:var(--panel); stroke-width:2; transition:opacity .18s,stroke-width .18s,r .18s; }
-      .nw-node text { fill:var(--text); font-size:10px; pointer-events:none; paint-order:stroke; stroke:var(--bg); stroke-width:3px; stroke-linejoin:round; }
+      .nw-node.nw-neighbor circle { stroke:var(--accent); stroke-width:3; }
+      .nw-label { display:none; fill:var(--text); font-size:13px; pointer-events:none; paint-order:stroke; stroke:var(--bg); stroke-width:4px; stroke-linejoin:round; }
+      .nw-label.nw-label-on { display:block; }
+      .nw-label-center { font-weight:800; font-size:16px; }
       .nw-node.nw-dimmed { opacity:.13; }
       .nw-node.nw-highlight circle { stroke:var(--accent); stroke-width:3.5; }
       .nw-node.nw-selected circle { stroke:var(--accent); stroke-width:4; }
       .nw-node:focus-visible circle { stroke:var(--accent-ink); stroke-width:4; }
       .nw-center circle { stroke:var(--accent); stroke-width:3; }
-      .nw-center text { font-weight:800; font-size:12px; }
       .nw-tooltip { position:absolute; z-index:3; display:none; max-width:240px; padding:7px 10px; border:1px solid var(--line-strong); border-radius:8px; background:var(--panel2); color:var(--text); font-size:11px; line-height:1.4; pointer-events:none; box-shadow:var(--shadow); }
       .nw-filters { display:flex; align-items:center; flex-wrap:wrap; gap:7px; margin-top:13px; }
       .nw-filter { display:inline-flex; align-items:center; gap:7px; padding:6px 10px; border:1px solid var(--line); border-radius:99px; background:var(--panel2); color:var(--muted); font:inherit; font-size:11px; cursor:pointer; transition:background .15s,border-color .15s,color .15s; }
@@ -224,14 +226,14 @@ Sections.network = function (root, DATA) {
         .nw-workspace { grid-template-columns:1fr; }
         .nw-detail-card { order:2; }
         .nw-graph-card { order:1; }
-        .nw-svg { min-height:280px; }
+        .nw-graph-wrap { overflow-x:auto; }
+        .nw-svg { min-width:760px; }
       }
       @media (max-width:520px) {
         .nw-shell { gap:14px; }
         .nw-graph-card,.nw-table-card { padding:11px; }
         .nw-stat { padding:11px; }
         .nw-stat-value { font-size:20px; }
-        .nw-graph-wrap,.nw-svg { min-height:250px; }
         .nw-table { min-width:600px; }
       }
     `;
@@ -260,7 +262,7 @@ Sections.network = function (root, DATA) {
               <div class="nw-graph-help">Hover to highlight · Select a node for details</div>
             </div>
             <div class="nw-graph-wrap">
-              <svg class="nw-svg" data-nw-graph viewBox="0 0 900 650" role="img" aria-label="Rocket Lab corporate and leadership relationship graph"></svg>
+              <svg class="nw-svg" data-nw-graph viewBox="0 0 1300 1040" role="img" aria-label="Rocket Lab corporate and leadership relationship graph"></svg>
               <div class="nw-tooltip" data-nw-tooltip></div>
             </div>
             <div class="nw-filters" data-nw-filters aria-label="Filter relationships by category"></div>
@@ -370,15 +372,36 @@ Sections.network = function (root, DATA) {
       ? edges
       : edges.filter((edge) => edge._category === activeCategory.value);
 
+    const VIEW_W = 1300;
+    const VIEW_H = 1040;
+    const CX = VIEW_W / 2;
+    const CY = VIEW_H / 2;
+    const BASE_R = 190;
+    const RING_GAP = 80;
+    const MIN_R = 150;
+    const MAX_R = 440;
+    const MIN_SPACING = 46;
+    const COLLISION_PAD = 24;
+    const MAX_NEIGHBOR_LABELS = 12;
+
+    const nodeRadius = (node) => {
+      if (centralNode && node.id === centralNode.id) return 26;
+      return node.type === "person" ? 9 : 12;
+    };
+
+    const truncate = (text, max) => {
+      const value = String(text == null ? "" : text);
+      const limit = max || 26;
+      return value.length > limit ? value.slice(0, limit - 1).trimEnd() + "\u2026" : value;
+    };
+
     const layoutNodes = () => {
       nodePositions.clear();
       nodeCategory.clear();
 
       if (!centralNode) return;
 
-      const cx = 450;
-      const cy = 325;
-      nodePositions.set(centralNode.id, { x: cx, y: cy });
+      nodePositions.set(centralNode.id, { x: CX, y: CY });
       nodeCategory.set(centralNode.id, "other");
 
       const grouped = new Map();
@@ -396,35 +419,106 @@ Sections.network = function (root, DATA) {
       if (grouped.has("other") && !sectorCategories.includes("other")) {
         sectorCategories.push("other");
       }
+      Array.from(grouped.keys())
+        .filter((category) => !sectorCategories.includes(category))
+        .forEach((category) => sectorCategories.push(category));
 
-      const allGroupedCategories = Array.from(grouped.keys()).filter(
-        (category) => !sectorCategories.includes(category)
-      );
-      allGroupedCategories.forEach((category) => sectorCategories.push(category));
-
-      const total = sectorCategories.length || 1;
-      const sectorSize = (Math.PI * 2) / total;
-      const startAngle = -Math.PI / 2;
+      // Each group gets its own arc, sized by how many nodes it holds.
+      const weights = sectorCategories.map((category) => grouped.get(category).length + 2);
+      const totalWeight = weights.reduce((sum, w) => sum + w, 0) || 1;
+      const placed = [];
+      let cursor = -Math.PI / 2;
 
       sectorCategories.forEach((category, categoryIndex) => {
         const group = grouped.get(category) || [];
-        const start = startAngle + categoryIndex * sectorSize;
-        const count = group.length;
-        const maxPerRing = Math.max(5, Math.floor((sectorSize * 310) / 76));
-        const ringCount = Math.max(1, Math.ceil(count / maxPerRing));
+        const sector = (weights[categoryIndex] / totalWeight) * Math.PI * 2;
+        const usable = sector * 0.86;
+        const usableStart = cursor + (sector - usable) / 2;
+        cursor += sector;
 
-        group.forEach((node, index) => {
-          const ring = Math.floor(index / maxPerRing);
-          const indexInRing = index % maxPerRing;
-          const nodesInRing = Math.min(maxPerRing, count - ring * maxPerRing);
-          const innerRadius = 135;
-          const radius = innerRadius + ring * 88;
-          const angle = start + (indexInRing + 0.5) * (sectorSize / nodesInRing);
-          nodePositions.set(node.id, {
-            x: cx + Math.cos(angle) * radius,
-            y: cy + Math.sin(angle) * radius
-          });
+        // Concentric rings inside the arc; add rings until everyone fits.
+        const rings = [];
+        let capacity = 0;
+        while (capacity < group.length && rings.length < 8) {
+          const radius = BASE_R + rings.length * RING_GAP;
+          const cap = Math.max(1, Math.floor((usable * radius) / MIN_SPACING));
+          rings.push({ radius, cap, n: 0 });
+          capacity += cap;
+        }
+
+        let remaining = group.length;
+        rings.forEach((ring, i) => {
+          const isLast = i === rings.length - 1;
+          ring.n = isLast
+            ? remaining
+            : Math.min(ring.cap, remaining, Math.round(group.length * ring.cap / capacity));
+          remaining -= ring.n;
         });
+
+        let pointer = 0;
+        rings.forEach((ring) => {
+          for (let i = 0; i < ring.n; i += 1) {
+            const node = group[pointer];
+            pointer += 1;
+            if (!node) break;
+            const angle = usableStart + (i + 0.5) * (usable / ring.n);
+            placed.push({
+              node,
+              r: nodeRadius(node),
+              x: CX + Math.cos(angle) * ring.radius,
+              y: CY + Math.sin(angle) * ring.radius
+            });
+          }
+        });
+      });
+
+      // Collision avoidance: push overlapping nodes apart, keep them in the drawing area.
+      for (let iteration = 0; iteration < 150; iteration += 1) {
+        let moved = false;
+
+        for (let i = 0; i < placed.length; i += 1) {
+          for (let j = i + 1; j < placed.length; j += 1) {
+            const a = placed[i];
+            const b = placed[j];
+            let dx = b.x - a.x;
+            let dy = b.y - a.y;
+            let dist = Math.sqrt(dx * dx + dy * dy);
+            const min = a.r + b.r + COLLISION_PAD;
+            if (dist < min) {
+              if (dist < 0.01) {
+                dx = Math.cos(i + 1);
+                dy = Math.sin(i + 1);
+                dist = 1;
+              }
+              const push = (min - dist) / 2;
+              const ux = dx / dist;
+              const uy = dy / dist;
+              a.x -= ux * push;
+              a.y -= uy * push;
+              b.x += ux * push;
+              b.y += uy * push;
+              moved = true;
+            }
+          }
+        }
+
+        placed.forEach((item) => {
+          const dx = item.x - CX;
+          const dy = item.y - CY;
+          const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+          const clamped = Math.max(MIN_R, Math.min(MAX_R, dist));
+          if (clamped !== dist) {
+            item.x = CX + (dx / dist) * clamped;
+            item.y = CY + (dy / dist) * clamped;
+            moved = true;
+          }
+        });
+
+        if (!moved) break;
+      }
+
+      placed.forEach((item) => {
+        nodePositions.set(item.node.id, { x: item.x, y: item.y });
       });
     };
 
@@ -447,6 +541,7 @@ Sections.network = function (root, DATA) {
 
       const edgeLayer = svgEl("g", { "aria-hidden": "true" });
       const nodeLayer = svgEl("g");
+      const labelLayer = svgEl("g", { "aria-hidden": "true" });
 
       edges.forEach((edge) => {
         const from = nodePositions.get(edge._from);
@@ -472,8 +567,7 @@ Sections.network = function (root, DATA) {
 
         const category = nodeCategory.get(node.id) || "other";
         const isCenter = centralNode && node.id === centralNode.id;
-        const isPerson = node.type === "person";
-        const radius = isCenter ? 20 : isPerson ? 7 : 10;
+        const radius = nodeRadius(node);
 
         const group = svgEl("g", {
           class: `nw-node${isCenter ? " nw-center" : ""}`,
@@ -496,12 +590,15 @@ Sections.network = function (root, DATA) {
         });
         group.appendChild(circle);
 
+        const onRight = position.x - CX >= 0;
         const label = svgEl("text", {
-          x: 0,
-          y: radius + 14,
-          "text-anchor": "middle"
-        }, node.name);
-        group.appendChild(label);
+          class: `nw-label${isCenter ? " nw-label-center" : ""}`,
+          "data-label": node.id,
+          x: isCenter ? position.x : position.x + (onRight ? radius + 9 : -(radius + 9)),
+          y: isCenter ? position.y + radius + 22 : position.y + 4,
+          "text-anchor": isCenter ? "middle" : onRight ? "start" : "end"
+        }, truncate(node.name));
+        labelLayer.appendChild(label);
 
         const title = svgEl("title", {}, `${node.name} · ${node.type}`);
         group.appendChild(title);
@@ -520,6 +617,16 @@ Sections.network = function (root, DATA) {
           clearHighlight();
         });
 
+        group.addEventListener("focus", () => {
+          hoveredId = node.id;
+          highlightNode(node.id);
+        });
+
+        group.addEventListener("blur", () => {
+          hoveredId = null;
+          clearHighlight();
+        });
+
         group.addEventListener("click", () => selectNode(node.id));
 
         group.addEventListener("keydown", (event) => {
@@ -534,16 +641,19 @@ Sections.network = function (root, DATA) {
 
       graphEl.appendChild(edgeLayer);
       graphEl.appendChild(nodeLayer);
+      graphEl.appendChild(labelLayer);
 
       if (!nodes.length) {
         const empty = svgEl("text", {
-          x: 450,
-          y: 325,
+          x: CX,
+          y: CY,
           "text-anchor": "middle",
           fill: "var(--muted)"
         }, "No network nodes available");
         graphEl.appendChild(empty);
       }
+
+      refreshFocus();
     };
 
     const showTooltip = (event, name) => {
@@ -568,11 +678,52 @@ Sections.network = function (root, DATA) {
         const match = edge && (edge._from === id || edge._to === id);
         element.classList.toggle("nw-highlight", Boolean(match));
       });
+
+      refreshFocus();
     };
 
     const clearHighlight = () => {
       graphEl.querySelectorAll(".nw-highlight").forEach((element) => {
         element.classList.remove("nw-highlight");
+      });
+      refreshFocus();
+    };
+
+    const neighborIds = (id) => {
+      const result = new Set();
+      visibleEdges().forEach((edge) => {
+        if (edge._from === id) result.add(edge._to);
+        else if (edge._to === id) result.add(edge._from);
+      });
+      result.delete(id);
+      return result;
+    };
+
+    // Labels are hidden by default. Only the centre node, the hovered and
+    // selected nodes, and (when there are few enough) their neighbours get one.
+    const refreshFocus = () => {
+      const labelIds = new Set();
+      const neighborSet = new Set();
+
+      if (centralNode) labelIds.add(centralNode.id);
+
+      [hoveredId, selectedId].forEach((id) => {
+        if (!id || !nodeMap.has(id)) return;
+        labelIds.add(id);
+        const near = neighborIds(id);
+        if (near.size <= MAX_NEIGHBOR_LABELS) {
+          near.forEach((other) => {
+            labelIds.add(other);
+            neighborSet.add(other);
+          });
+        }
+      });
+
+      graphEl.querySelectorAll("[data-label]").forEach((element) => {
+        element.classList.toggle("nw-label-on", labelIds.has(element.getAttribute("data-label")));
+      });
+      graphEl.querySelectorAll(".nw-node").forEach((element) => {
+        element.classList.toggle("nw-neighbor", neighborSet.has(element.getAttribute("data-node")));
       });
     };
 
